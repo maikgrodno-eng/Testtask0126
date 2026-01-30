@@ -2,6 +2,7 @@ t = int(input().strip())
 results = []
 
 for _ in range(t):
+
     s = input().strip()
     n = len(s)
 
